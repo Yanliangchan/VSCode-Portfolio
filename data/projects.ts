@@ -38,6 +38,15 @@ export const projects: Project[] = [
     tier: 'work',
   },
   {
+    title: 'TopoLogic',
+    description:
+      'Self-hosted infrastructure planning that keeps one connected model of locations, hardware, networks, workloads, storage and labs — so changes can be planned against it before anything is bought or built.',
+    logo: '/logos/topologic.svg',
+    link: 'https://topologic.yanliangchan.com/',
+    slug: 'topologic',
+    tier: 'work',
+  },
+  {
     title: 'Project-Eidolon',
     description:
       'A personal knowledge-management "second brain" that fine-tunes an AI model on my own notes, so it can draft emails and notes that already read in my voice.',

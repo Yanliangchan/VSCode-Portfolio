@@ -98,6 +98,54 @@
   letter-spacing: 0.6px;
 }
 
+.gamesLink {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 20px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--tree-border);
+  border-radius: 10px;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+.gamesLink:hover {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.2);
+  transform: translateY(-2px);
+}
+
+.gamesLinkIcon {
+  flex-shrink: 0;
+  color: var(--accent-color);
+}
+
+.gamesLinkText {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.gamesLinkTitle {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-color);
+}
+
+.gamesLinkSubtitle {
+  font-size: 13px;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.gamesLinkArrow {
+  flex-shrink: 0;
+  margin-left: auto;
+  color: rgba(255, 255, 255, 0.4);
+}
+
 /* Footer */
 .footer {
   margin-top: 48px;

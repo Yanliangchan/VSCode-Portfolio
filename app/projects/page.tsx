@@ -1,5 +1,5 @@
 import { Metadata } from 'next';
-import { VscFolderOpened, VscGithub, VscLinkExternal } from 'react-icons/vsc';
+import { VscFolderOpened, VscGithub, VscLinkExternal, VscRocket } from 'react-icons/vsc';
 
 import ProjectCard from '@/components/ProjectCard';
 import { projects } from '@/data/projects';
@@ -43,16 +43,31 @@ const ProjectsPage = () => {
           ))}
         </div>
 
-        {gameProjects.length > 0 && (
-          <section className={styles.gamesSection}>
-            <h2 className={styles.gamesSectionTitle}>Side Projects</h2>
+        <section className={styles.gamesSection}>
+          <h2 className={styles.gamesSectionTitle}>Side Projects</h2>
+          {gameProjects.length > 0 && (
             <div className={styles.grid}>
               {gameProjects.map((project) => (
                 <ProjectCard key={project.slug} project={project} />
               ))}
             </div>
-          </section>
-        )}
+          )}
+          <a
+            href="https://games.yanliangchan.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className={styles.gamesLink}
+          >
+            <VscRocket size={20} className={styles.gamesLinkIcon} />
+            <div className={styles.gamesLinkText}>
+              <span className={styles.gamesLinkTitle}>SAF-themed games</span>
+              <span className={styles.gamesLinkSubtitle}>
+                Enlisted, Command, and other fan-made projects built for fun — on their own page
+              </span>
+            </div>
+            <VscLinkExternal size={14} className={styles.gamesLinkArrow} />
+          </a>
+        </section>
 
         <footer className={styles.footer}>
           <div className={styles.footerLine} />
